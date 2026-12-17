@@ -141,59 +141,22 @@
     root.classList.add('gsap-active');
     gsap.registerPlugin(ScrollTrigger);
 
-    // Hero staggered entrance on initial load
+    // Keep the hero entrance restrained and easy to follow.
     const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
     heroTl
-      .from('.hero__title-line > span', {
-        yPercent: 112,
+      .from('.hero__title-line', {
         opacity: 0,
-        duration: 0.9,
-        stagger: 0.1
+        duration: 0.6
       })
       .from(
         '.hero-anim',
         {
-          y: 22,
           opacity: 0,
-          duration: 0.75,
-          stagger: 0.08
+          duration: 0.45,
+          stagger: 0.05
         },
-        '-=0.55'
+        '-=0.25'
       );
-
-    // About portrait clip-path reveal + subtle scale settle
-    const photoFrame = document.querySelector('.about__photo-frame');
-    if (photoFrame) {
-      gsap.fromTo(
-        photoFrame,
-        { clipPath: 'inset(12% 0 0 0 round 14px)', opacity: 0 },
-        {
-          clipPath: 'inset(0% 0 0 0 round 14px)',
-          opacity: 1,
-          duration: 1.0,
-          ease: 'power3.out',
-          scrollTrigger: {
-            trigger: photoFrame,
-            start: 'top 82%',
-            once: true
-          }
-        }
-      );
-
-      const photoImg = photoFrame.querySelector('img');
-      if (photoImg) {
-        gsap.from(photoImg, {
-          scale: 1.08,
-          duration: 1.15,
-          ease: 'power3.out',
-          scrollTrigger: {
-            trigger: photoFrame,
-            start: 'top 82%',
-            once: true
-          }
-        });
-      }
-    }
 
     // Scroll-triggered reveals for standard blocks
     gsap.utils.toArray('.reveal-up').forEach((el) => {

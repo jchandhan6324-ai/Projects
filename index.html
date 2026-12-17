@@ -8,11 +8,11 @@
     content="Chandan J — MCA Cybersecurity student at Chanakya University, Bengaluru with a BCA background. Interested in Web Development, Cybersecurity, Frontend Development, and Creative Technology.">
   <title>Chandan J — MCA Cybersecurity &amp; Web Developer Portfolio</title>
 
-  <!-- Google Fonts: High-Contrast Editorial Serif + Geometric Display + Technical Mono -->
+  <!-- Google Fonts: Geometric Headings + Readable Sans + Technical Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
@@ -163,63 +163,37 @@
 
   <main id="main-content">
     <!-- ==================== 01. HOME / HERO ==================== -->
-    <section class="hero section" id="home" data-section="home">
-      <!-- Subtle Animated Geometric Background -->
+    <section class="hero section" id="home" data-section="home" aria-labelledby="heroTitle">
       <div class="hero__geo-bg" aria-hidden="true">
-        <span class="geo-circle geo-circle--1" data-parallax="0.04"></span>
-        <span class="geo-circle geo-circle--2" data-parallax="-0.03"></span>
+        <span class="geo-circle geo-circle--1"></span>
+        <span class="geo-circle geo-circle--2"></span>
         <span class="geo-slash"></span>
       </div>
 
       <div class="container hero__container">
         <div class="hero__grid">
-          <!-- Top-Left Bold Architectural Block (Original CJ Mark) -->
-          <div class="hero__monogram-card hero-anim" data-parallax="-0.03" data-tilt>
-            <div class="hero__monogram-inner">
-              <span class="hero__monogram-letters">CJ</span>
-              <span class="hero__monogram-arc" aria-hidden="true"></span>
-            </div>
-            <div class="hero__monogram-foot mono-label">
-              <span>CHANDAN J</span>
-              <span>BLR &rsquo;26</span>
-            </div>
-          </div>
+          <div class="hero__content">
+            <p class="hero__eyebrow mono-label hero-anim">
+              <span class="hero__eyebrow-mark" aria-hidden="true"></span>
+              <span>MCA CYBERSECURITY &bull; BENGALURU, INDIA</span>
+            </p>
 
-          <!-- Offset Editorial Statement with Integrated Portrait Identity -->
-          <div class="hero__editorial">
-            <div class="zigzag-row hero-anim">
-              <svg class="zigzag-svg" width="46" height="8" viewBox="0 0 46 8" fill="none" aria-hidden="true">
-                <path d="M1 6.5L5.5 1.5L10 6.5L14.5 1.5L19 6.5L23.5 1.5L28 6.5L32.5 1.5L37 6.5L41.5 1.5L45 5.5"
-                  stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
-              </svg>
-              <span class="mono-label">BENGALURU, KARNATAKA, INDIA</span>
-            </div>
-
-            <h1 class="hero__title">
-              <span class="hero__title-line"><span>Crafting modern web interfaces</span></span>
-              <span class="hero__title-line"><span>with <span class="hero__highlight">cybersecurity,</span>
-                  frontend</span></span>
-              <span class="hero__title-line"><span>&amp; <span class="hero__highlight hero__highlight--rose">creative
-                    technology.</span></span></span>
+            <h1 class="hero__title" id="heroTitle">
+              <span class="hero__title-line">Chandan <span class="hero__highlight">J.</span></span>
             </h1>
 
-            <div class="hero__intro-row hero-anim">
-              <div class="hero__identity-chip">
-                <div class="hero__mini-avatar">
-                  <img src="assets/images/chandan-profile.webp" alt="Portrait of Chandan J" width="787" height="1024"
-                    loading="eager">
-                </div>
-                <div class="hero__identity-meta">
-                  <span class="mono-label text-accent">CHANDAN J &bull; MCA CYBERSECURITY</span>
-                  <span class="hero__identity-place">Chanakya University, Bengaluru</span>
-                </div>
-              </div>
+            <p class="hero__role hero-anim">
+              Cybersecurity student <span aria-hidden="true">&amp;</span> web developer
+            </p>
+            <p class="hero__intro hero-anim">
+              I build clean, responsive web experiences with a focus on frontend development and security-conscious software.
+            </p>
 
-              <p class="hero__intro">
-                I&rsquo;m <strong>Chandan J</strong>, an MCA Cybersecurity student with a BCA background,
-                focused on building clean, responsive web experiences and security-conscious software.
-              </p>
-            </div>
+            <ul class="hero__focus-list hero-anim" aria-label="Areas of focus">
+              <li>Frontend development</li>
+              <li>Cybersecurity</li>
+              <li>Creative technology</li>
+            </ul>
 
             <div class="hero__cta-group hero-anim">
               <a href="#projects" class="btn-primary magnetic" data-cursor="Projects">
@@ -231,17 +205,30 @@
               </a>
             </div>
           </div>
+
+          <figure class="hero__portrait hero-anim">
+            <div class="hero__portrait-frame">
+              <img src="assets/images/chandan-profile.webp"
+                alt="Portrait of Chandan J, MCA Cybersecurity student in Bengaluru" width="787" height="1024"
+                fetchpriority="high">
+              <span class="hero__portrait-shade" aria-hidden="true"></span>
+              <span class="hero__portrait-index mono-label">PROFILE / 01</span>
+            </div>
+            <figcaption class="hero__portrait-caption">
+              <span class="hero__portrait-caption-name">CHANDAN J</span>
+              <span class="mono-label">CHANAKYA UNIVERSITY &bull; BENGALURU</span>
+            </figcaption>
+          </figure>
         </div>
 
-        <!-- Bottom Meta Strip with Animated Scroll Indicator -->
         <div class="hero__bottom hero-anim">
           <div class="hero__meta-strip mono-label">
-            <span>01 / HOME</span>
-            <span>WEB DEVELOPMENT &bull; CYBERSECURITY &bull; CREATIVE TECH</span>
-            <a href="#about" class="hero__scroll-cue" aria-label="Scroll to About section">
-              <span>SCROLL TO EXPLORE</span>
-              <span class="hero__scroll-track" aria-hidden="true"><span class="hero__scroll-thumb"></span></span>
-            </a>
+            <span>WEB DEVELOPMENT</span>
+            <span class="hero__meta-separator" aria-hidden="true"></span>
+            <span>CYBERSECURITY</span>
+            <span class="hero__meta-separator" aria-hidden="true"></span>
+            <span>FRONTEND DEVELOPMENT</span>
+            <a href="#about" class="hero__scroll-cue">Scroll to explore <span aria-hidden="true">&darr;</span></a>
           </div>
         </div>
       </div>
@@ -269,7 +256,7 @@
       </div>
     </div>
 
-    <!-- ==================== 02. ABOUT (ASYMMETRICAL PORTRAIT + EDITORIAL CARDS) ==================== -->
+    <!-- ==================== 02. ABOUT (PROFILE + EDITORIAL CARDS) ==================== -->
     <section class="about section" id="about" data-section="about">
       <!-- Giant Subtle Crimson Monogram Watermark & Minimal Geometric Accents -->
       <div class="about__bg-ring" aria-hidden="true" data-parallax="0.06">CJ&deg;</div>
@@ -344,22 +331,6 @@
             </article>
           </div>
 
-          <!-- Right Column: Large Asymmetrical Editorial Portrait -->
-          <div class="about__photo-col reveal-up">
-            <figure class="about__photo-wrap" data-tilt>
-              <div class="about__photo-accent-box" aria-hidden="true"></div>
-              <div class="about__photo-frame reveal-clip">
-                <img src="assets/images/chandan-profile.webp"
-                  alt="Chandan J — MCA Cybersecurity student and web developer in Bengaluru" width="787" height="1024"
-                  loading="lazy">
-              </div>
-              <figcaption class="about__photo-tag mono-label reveal-up" data-delay="160">
-                <span class="about__tag-dot" aria-hidden="true"></span>
-                <span>CHANDAN J</span>
-                <span class="text-accent">BENGALURU, IN</span>
-              </figcaption>
-            </figure>
-          </div>
         </div>
       </div>
     </section>
